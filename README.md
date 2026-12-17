@@ -1,5 +1,11 @@
 # 🐾 Comedero automático para mascotas en FPGA
 
+![FPGA](https://img.shields.io/badge/FPGA-Cyclone%20IV%20E%20EP4CE6-blue)
+![Verilog](https://img.shields.io/badge/HDL-Verilog--2001-orange)
+![Quartus](https://img.shields.io/badge/Quartus%20Prime-25.1std%20Lite-0071C5)
+![Simulación](https://img.shields.io/badge/simulaci%C3%B3n-21%2F21%20OK-brightgreen)
+![Estado](https://img.shields.io/badge/probado%20en%20tarjeta-s%C3%AD-brightgreen)
+
 **Proyecto final de Electrónica Digital I — Universidad Nacional de Colombia**
 
 Comedero que decide **cuánto** y **cuándo** darle de comer a una mascota, y que **comprueba con una báscula** que la comida sí cayó al plato. Todo se maneja con un teclado 4×4 y una pantalla LCD 16×2, con el reloj interno de la FPGA.
